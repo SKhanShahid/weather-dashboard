@@ -39,4 +39,4 @@ A dynamic and interactive weather application that provides real-time weather in
 
 ## 🔗 Live Demo
 
-[Link to your live project will go here once it's deployed on GitHub Pages.]
+(https://skhanshahid.github.io/weather-dashboard/)
